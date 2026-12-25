@@ -12,6 +12,8 @@ Contributions welcome!
 # Training Data Integrity & Agent-Generated Data
  * [DOS (dos-kernel)](https://github.com/anthony-chaudhary/dos-kernel) Trust kernel for fleets of AI agents — verifies what an agent actually did from evidence the agent cannot forge (git ancestry, test results); its `reward()` verdict gates which agent trajectories may enter a training set, rejecting "resolved" claims the evidence refutes.
  * [Cleanlab](https://github.com/cleanlab/cleanlab) Data-centric AI library for finding label errors and data quality issues in training sets.
+ * [Groundset Bounding Box IoU Calculator](https://groundsetdata.com/tools/bounding-box-iou-calculator) Free browser-based Intersection over Union (IoU) calculator with visual overlap preview and threshold check for corner (x1, y1, x2, y2) or size (x, y, w, h) boxes.
+ * [Groundset Inter-Annotator Agreement Calculator](https://groundsetdata.com/tools/inter-annotator-agreement-calculator) Free browser-based calculator for percent agreement and Cohen's kappa between two annotators using a 2x2 matrix or pasted label pairs.
 
 # Closed Source Platforms
 * [Kili](https://kili-technology.com/)
